@@ -3,7 +3,8 @@
 Project repository and operating playbook for **Clocore Notebook** — a B2B-focused custom notebook, journal and planner business website.
 
 - Website: https://notebook.clocore.com
-- Positioning: Custom Notebook Manufacturer & OEM/ODM Partner in China
+- SEO positioning: Custom Notebook Manufacturer in China; retain Manufacturer as a core commercial search term.
+- Business model: Clocore coordinates Chinese partner factories and provides notebook customization, product development, OEM/ODM and production coordination. Do not claim Clocore owns or operates a factory unless verified evidence changes this fact.
 - Primary conversion: Request a Quote
 - Stack direction: WordPress + Gutenberg + GeneratePress + Rank Math SEO
 
@@ -15,9 +16,10 @@ Project repository and operating playbook for **Clocore Notebook** — a B2B-foc
 4. [Growth Roadmap & KPIs](docs/04-growth-roadmap-and-kpis.md)
 5. [Facts & Proof Register](docs/05-facts-and-proof-register.md)
 6. [Codex & AI Operating Rules](docs/06-codex-and-ai-operating-rules.md)
+7. [Business & Product Specification](docs/07-business-and-product-specification.md)
 
 ## Operating principle
 
-Build a credible B2B inquiry channel, not a content-volume website. Product capabilities, specifications, MOQ, lead times, certifications and customer cases must be verified before publication.
+Build a credible B2B inquiry channel, not a content-volume website. Manufacturer is an intentional SEO positioning and keyword target; public claims about factory ownership, production assets, capacity and quality controls must accurately describe the verified partner-factory model. Product capabilities, specifications, MOQ, lead times, certifications and customer cases must be verified before publication.
 
 These project documents are the source of truth for future website, SEO, GEO, content and Codex tasks. Update them when business decisions or verified facts change.
